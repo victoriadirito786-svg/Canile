@@ -58,7 +58,7 @@ function HomePage() {
         <div className="w-full max-w-2xl">
           {/* titolo */}
           <div className="flex items-center justify-between mb-8">
-            <h1 className="font-bold text-4xl">I cani da adottare</h1>
+            <h1 className="font-bold text-4xl">Cani da adottare</h1>
             {loading && !!dogs.length && <Loader2 className="animate-spin" />}
             <Link to={"/dogs/new"}>
               <Button>
